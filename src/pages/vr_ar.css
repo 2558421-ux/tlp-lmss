@@ -1,0 +1,95 @@
+.section {
+    padding: 20px;
+    margin: 20px;
+    border: 1px solid #444;
+    background-color: #111;
+    display: block;
+  }
+
+  /* Header **/
+  header{
+    background:#141814ef;
+    color:#ffffff;
+    padding-top:50px;
+    display: flex;
+    min-height:70px;
+    border-bottom:#75e81d 3px solid;
+  }
+  
+  header a{
+    color:#ffffff;
+    text-decoration:none;
+    text-transform: uppercase;
+    font-size:16px;
+  }
+  
+  header li{
+    float:left;
+    display:inline;
+    padding: 0 20px 0 20px;
+  }
+  
+  header #branding{
+    float:left;
+  }
+  
+  header #branding h1{
+    margin:0;
+  }
+  
+  header nav{
+    float:right;
+    margin-top:10px;
+  }
+  
+  header .highlight, header .current a{
+    color:#62ff00;
+    font-weight:bold;
+  }
+  
+  header a:hover{
+    color:#cccccc;
+    font-weight:bold;
+  }
+  
+h2 {
+    font: 2em sans-serif;
+    color: #efffb0;
+}
+.ul {
+    list-style-type: lower-roman;
+    padding-left: 0; 
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 70px;
+}
+
+.ul li {
+    background: rgba(22, 22, 22, 0.7);
+    border-radius: 8px; 
+    margin-bottom: 15px; 
+    color: #fff;
+    padding-left: 35px; 
+    padding-right: 35px;
+    border:1px dashed #fff;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-size: 1.2em; 
+    transition: background-color 0.3s ease;
+}
+
+ul li:hover {
+    background-color: #156e03;
+    color: white; 
+}
+.p {
+    font: 25px sans-serif;
+}
+
+@media (max-width: 768px) {
+  header h1{
+    padding-top:50px;
+  }
+}

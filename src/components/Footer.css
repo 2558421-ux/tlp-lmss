@@ -1,0 +1,54 @@
+.main-footer {
+  position: relative;
+  bottom: 0;
+  right: 0;
+  height: 70px;
+  background-color: #000;
+  color: #fff;
+  border-top: 1px solid #e4e6fc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  z-index: 100;
+  transition: left 0.3s ease;
+}
+
+.footer-left, .footer-right {
+  display: flex;
+  align-items: center;
+  font-size: 17px;
+  color: #fff;
+}
+
+.theme-toggle-btn {
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  margin-left: 5px;
+  font-size: 14px;
+}
+
+.theme-toggle-btn:hover {
+  color: #44d83f;
+}
+
+/* Collapsed sidebar state */
+.sidebar-collapsed .main-footer {
+  left: 70px; /* Collapsed sidebar width */
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .main-footer {
+    left: 0;
+    padding: 0;
+    height: 50px;
+    font-size: 12px;
+  }
+  
+  .theme-toggle-btn {
+    margin-left: 10px;
+  }
+}

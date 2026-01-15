@@ -1,0 +1,116 @@
+.gmeet-timetable {
+    padding: 0px;
+    margin-top: -20px;
+    text-align: center;
+    background-color: #26262673;
+  }
+  
+  .page-header {
+    margin-bottom: 30px;
+  }
+  
+  .page-title h4 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-left: 20px;
+    margin-bottom: 5px;
+  }
+  
+  .page-title h6 {
+    font-size: 14px;
+    color: #ffffff;
+  }
+  
+  .breadcrumb {
+    padding: 0;
+    background: transparent;
+    font-size: 13px;
+  }
+  
+  .breadcrumb-item a {
+    color: #007bff;
+    text-decoration: none;
+  }
+  
+  .card-body {
+    padding: 25px;
+    background-color: #262626;
+    border-radius: 10px;
+  }
+  
+  .table-controls {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: row;
+  }
+  .table-responsive{
+    color: white;
+  }
+  .table{
+    background-color: #232323;
+  }
+  .table td {
+    color: white;
+  }
+  .table th {
+    border-top: none;
+    font-weight: 600;
+    color: #ffffff;
+    background-color: #495057;
+  }
+  
+  .table td, .table th {
+    vertical-align: middle;
+  }
+  
+  .badge {
+    font-weight: 500;
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+  
+  .badge-success {
+    background-color: #28a745;
+  }
+  
+  .badge-secondary {
+    background-color: #6c757d;
+  }
+  
+  .btn-sm {
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+  
+  .btn-primary {
+    background-color: #3f6ad8;
+    border-color: #3f6ad8;
+  }
+  
+  .btn-primary:hover {
+    background-color: #2e59c7;
+    border-color: #2a52bb;
+  }
+  
+  .btn-info {
+    background-color: #16aaff;
+    border-color: #16aaff;
+  }
+  
+  .btn-danger {
+    background-color: #f1556c;
+    border-color: #f1556c;
+  }
+  
+  .form-control {
+    height: calc(1.5em + 0.75rem + 10px);
+    font-size: 14px;
+  }
+  
+  .text-right {
+    text-align: right;
+  }
+  
+  .ml-1 {
+    margin-left: 5px;
+  }

@@ -1,0 +1,26 @@
+/* teachers_courses */
+.course-section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #4af750;
+    text-align: center;
+  }
+  
+  .course-lists {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 0;
+  }
+  
+  .course-list li {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    color: white;
+    font-size: 1.1rem;
+  }
+  
+  .course-list li:last-child {
+    border-bottom: none;
+  }

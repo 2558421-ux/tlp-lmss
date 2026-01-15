@@ -1,0 +1,445 @@
+/* Profile Page Styles */
+.profile-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #000;
+    color: #ddd;
+    padding-top: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .profile-header {
+    background-color: #1a5615;
+    color: white;
+    padding: 20px 40px;
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.361);
+  }
+  
+  .logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .app-logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #3fdb34;
+  }
+  
+  .logo-container h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+  }
+  
+  .profile-content {
+    display: flex;
+    flex: 1;
+    padding: 30px;
+    gap: 30px;
+  }
+  
+  .profile-sidebar {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+  
+  .user-card {
+    background-color: rgb(37, 37, 37);
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 4px 6px rgba(255, 255, 255, 0.607);
+    text-align: center;
+  }
+  
+  .avatar-container {
+    position: relative;
+    margin: 0 auto 20px;
+    width: 120px;
+    height: 120px;
+  }
+  
+  .profile-avatar {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #34db3f;
+    transition: transform 0.3s ease;
+  }
+  
+  .profile-avatar:hover {
+    transform: scale(1.3);
+  }
+
+  .avatar-edit {
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    background-color: #34db37;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: white;
+  }
+  
+  .user-card h2 {
+    margin: 0 0 5px;
+    font-size: 20px;
+    color: #c9f8cb;
+  }
+  
+  .user-card p {
+    margin: 0;
+    color: #ccf7c4;
+    font-size: 14px;
+  }
+  
+  .user-card .organization {
+    color: #3498db;
+    font-weight: 500;
+    margin-bottom: 20px;
+  }
+  
+  .profile-stats {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #ecf0f1;
+  }
+  
+  .stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .stat-value {
+    font-size: 18px;
+    font-weight: 600;
+    color: #b2b3b4;
+  }
+  
+  .stat-label {
+    font-size: 12px;
+    color: #caf8a0;
+    margin-top: 5px;
+  }
+  
+  .profile-nav {
+    background-color: rgb(37, 37, 37);
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(215, 215, 215, 0.233);
+    display: flex;
+    flex-direction: column;
+    padding: 15px 0;
+  }
+  
+  .nav-item {
+    border: none;
+    background-color: rgba(0, 0, 0, 0.15);
+    padding: 12px 25px;
+    text-align: left;
+    color: #ffffff;
+    font-size: 15px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+  }
+  
+  .nav-item:hover {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.08);;
+  }
+  
+  .nav-item.active {
+    color: #10b981;
+  background-color: rgba(16, 185, 129, 0.15);
+    border-left: 3px solid #3498db;
+  }
+  
+  .nav-item i {
+    width: 20px;
+    text-align: center;
+  }
+  
+  .profile-main {
+    flex: 1;
+    background-color: rgb(30, 30, 30);
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(212, 212, 212, 0.452);
+    padding: 25px;
+  }
+  
+  .profile-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 30px;
+  }
+  
+  .btn-edit, .btn-save, .btn-cancel {
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-edit {
+    background-color: #2f3332;
+    color: white;
+    padding: 23px 45px;
+    border: none;
+  }
+  
+  .btn-edit:hover {
+    background-color: #2980b9;
+  }
+  
+  .btn-save {
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    margin-right: 10px;
+  }
+  
+  .btn-save:hover {
+    background-color: #27ae60;
+  }
+  
+  .btn-cancel {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+  }
+  
+  .btn-cancel:hover {
+    background-color: #c0392b;
+  }
+  
+  .profile-details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .profile-details h3 {
+    margin: 0 0 20px;
+    color: #c0e3b0;
+    font-size: 18px;
+    padding: 10px;
+    border-bottom: 1px solid #ecf0f1;
+  }
+  
+  .detail-group {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .detail-group label {
+    width: 150px;
+    font-weight: 500;
+    color: #c0e3b0;
+    font-size: 14px;
+    padding-top: 8px;
+  }
+  
+  .detail-group p {
+    flex: 1;
+    margin: 0;
+    padding: 8px 0;
+    color: #c0e3b0;
+  }
+  
+  .detail-group input, .detail-group textarea {
+    flex: 1;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+  }
+  
+  .detail-group input:focus, .detail-group textarea:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 3px rgba(213, 213, 214, 0.546);
+  }
+  
+  .detail-group textarea {
+    min-height: 100px;
+    resize: vertical;
+  }
+  
+  .tab-content {
+    padding: 20px 0;
+  }
+  
+  .tab-content h3 {
+    margin: 0 0 20px;
+    color: #c0e3b0;
+    font-size: 18px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ecf0f1;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 992px) {
+    .profile-content {
+      flex-direction: column;
+    }
+  
+    .profile-sidebar {
+      width: 100%;
+      flex-direction: row;
+      flex-wrap: wrap;
+    }
+  
+    .user-card {
+      flex: 1;
+      min-width: 300px;
+    }
+  
+    .profile-nav {
+      flex: 1;
+      min-width: 200px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .profile-header {
+      padding: 15px 20px;
+    }
+  
+    .profile-content {
+      padding: 20px;
+    }
+  
+    .detail-group {
+      flex-direction: column;
+      gap: 5px;
+    }
+  
+    .detail-group label {
+      width: 100%;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .user-card {
+      min-width: 100%;
+    }
+  
+    .profile-nav {
+      min-width: 100%;
+    }
+  
+    .edit-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      width: 100%;
+    }
+  
+    .btn-save, .btn-cancel {
+      width: 100%;
+      justify-content: center;
+    }
+  }
+
+  /* Add these styles to your existing Profile.css */
+
+/* Loading State */
+.loading-profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  color: #c0e3b0;
+}
+
+.loading-spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #34db3f;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 20px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Messages */
+.message {
+  padding: 15px;
+  margin: 20px;
+  border-radius: 5px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.message.success {
+  background-color: rgba(52, 219, 63, 0.2);
+  color: #34db3f;
+  border: 1px solid #34db3f;
+}
+
+.message.error {
+  background-color: rgba(231, 76, 60, 0.2);
+  color: #e74c3c;
+  border: 1px solid #e74c3c;
+}
+
+/* User Role */
+.user-role {
+  color: #3498db;
+  font-weight: 500;
+  font-size: 14px;
+  margin: 5px 0 10px 0;
+  padding: 3px 10px;
+  background-color: rgba(52, 152, 219, 0.1);
+  border-radius: 15px;
+  display: inline-block;
+}
+
+/* Readonly Fields */
+.readonly-field {
+  color: #888;
+  font-style: italic;
+  padding: 8px 0;
+}
+
+/* Edit Mode Styles */
+.detail-group input:disabled {
+  background-color: #2a2a2a;
+  color: #888;
+  cursor: not-allowed;
+}
+
+/* Role-specific colors */
+.user-role.admin { color: #e74c3c; background-color: rgba(231, 76, 60, 0.1); }
+.user-role.teacher { color: #3498db; background-color: rgba(52, 152, 219, 0.1); }
+.user-role.learner { color: #2ecc71; background-color: rgba(46, 204, 113, 0.1); }
+.user-role.parent { color: #9b59b6; background-color: rgba(155, 89, 182, 0.1); }

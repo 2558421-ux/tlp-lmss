@@ -1,0 +1,221 @@
+/* Sidebar Base Styles */
+.sidebar {
+  position: fixed;
+  top: 70px;
+  left: 0;
+  bottom: 0;
+  width: 300px; /* Increased width */
+  background-color: #063102;
+  color: #fff;
+  transition: all 0.3s ease;
+  z-index: 100;
+  overflow-y: auto;
+  box-shadow: 4px 0 15px rgba(0, 0, 0, 0.2);
+  font-size: 1.1rem; /* Base font size increased */
+}
+
+.sidebar-content {
+  padding: 25px 0; /* More padding */
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Main Menu Items - Larger Size */
+.sidebar-item {
+  margin: 8px 15px; /* Increased margin */
+  border-radius: 8px;
+  overflow: hidden;
+  transition: all 0.2s ease;
+}
+
+.sidebar-item > div {
+  display: flex;
+  align-items: center;
+  padding: 18px 25px; /* Significantly larger padding */
+  cursor: pointer;
+  color: #e2e8f0;
+  font-size: 1.15rem; /* Larger font */
+}
+
+.sidebar-item:hover {
+  background-color: #073f0279;
+}
+
+.sidebar-item.active {
+  background-color: rgb(12, 36, 8);
+  border-left: 4px solid #13b910; /* Thicker border */
+}
+
+.sidebar-icon {
+  font-size: 24px; /* Larger icons */
+  width: 28px; /* More icon space */
+  text-align: center;
+  margin-right: 20px; /* More spacing */
+  color: #5c605a;
+}
+
+.sidebar-item.active .sidebar-icon {
+  color: #10b981;
+}
+
+.sidebar-label {
+  font-size: 1.15rem; /* Larger text */
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Submenu Styles - Larger */
+.submenu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background-color: rgba(0, 0, 0, 0.15);
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+}
+
+.submenu.open {
+  max-height: 800px; /* Allow more space */
+}
+
+.submenu-item {
+  padding: 16px 25px 16px 70px; /* Larger padding */
+  cursor: pointer;
+  font-size: 1.05rem; /* Slightly smaller than main items */
+  color: #cbd5e1;
+  transition: all 0.2s ease;
+}
+
+.submenu-item:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+.submenu-item.active {
+  color: #10b981;
+  background-color: rgba(16, 185, 129, 0.15);
+  font-weight: 500;
+}
+
+/* Collapsed State - Still Larger */
+.sidebar.collapsed {
+  width: 90px; /* Slightly wider when collapsed */
+}
+
+.sidebar.collapsed .sidebar-label,
+.sidebar.collapsed .submenu {
+  display: none;
+}
+
+.sidebar.collapsed .sidebar-item > div {
+  justify-content: center;
+  padding: 22px 0; /* Taller items when collapsed */
+}
+
+.sidebar.collapsed .sidebar-icon {
+  margin-right: 0;
+  font-size: 26px; /* Even larger icons when collapsed */
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 992px) {
+  .sidebar {
+    left: -300px;
+    width: 300px;
+  }
+  
+  .sidebar.mobile-open {
+    left: 0;
+  }
+  
+  .sidebar.collapsed.mobile-open {
+    width: 300px; /* Full width when mobile open */
+  }
+  
+  .sidebar.collapsed.mobile-open .sidebar-label {
+    display: inline; /* Show labels when mobile open */
+  }
+ 
+}
+
+/* Role Badge Section - ADD TO YOUR EXISTING CSS */
+.role-badge-section {
+  padding: 15px 20px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.role-badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.role-icon {
+  font-size: 18px;
+}
+
+.role-text {
+  flex-grow: 1;
+}
+
+/* Role-specific badge colors */
+.role-admin {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.role-teacher {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+}
+
+.role-learner {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  color: white;
+}
+
+.role-parent {
+  background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+  color: white;
+}
+
+/* Collapsed state for role badge */
+.sidebar.collapsed .role-badge-section {
+  padding: 15px 10px;
+  text-align: center;
+}
+
+.sidebar.collapsed .role-badge {
+  flex-direction: column;
+  padding: 10px 5px;
+  gap: 5px;
+}
+
+.sidebar.collapsed .role-text {
+  font-size: 0.7rem;
+  display: block;
+}
+
+/* Mobile adjustments */
+@media (max-width: 992px) {
+  .role-badge-section {
+    padding: 10px 15px;
+  }
+  
+  .role-badge {
+    padding: 8px 12px;
+  }
+}
+

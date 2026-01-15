@@ -1,0 +1,705 @@
+/* Header Styles */
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  height: 70px;
+  background-color: #000;
+  color: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+/* Sidebar Toggle */
+/* Add these styles to your Header.css */
+.sidebar-toggle {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  transition: all 0.3s ease;
+}
+
+.sidebar-toggle:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Show the toggle button on all screen sizes */
+.sidebar-toggle {
+  display: flex !important;
+}
+
+
+
+@media (max-width: 768px) {
+  .sidebar-toggle {
+    margin-right: 5px;
+  }
+  
+  .header-logo {
+    margin-left: 0;
+  }
+}
+
+/* Logo Section */
+.header-logo {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.logo-img {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+}
+
+.logo-text {
+  font-size: 3rem;
+  font-weight: 600;
+  color: #fff;
+}
+/* Add these styles to your Header.css */
+.logo-text marquee {
+  display: inline-block;
+  width: auto; /* Adjust based on your needs */
+  color: #fff;
+  font-size: 3rem;
+  font-weight: 600;
+  margin: 0 10px;
+  text-shadow: 0 0 5px rgba(0, 255, 100, 0.5);
+}
+
+/* Make sure the marquee doesn't affect layout */
+.logo-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+/* Search Bar */
+.header-search {
+  flex: 1;
+  max-width: 500px;
+  margin: 0 20px;
+}
+
+.search-container {
+  display: flex;
+  border: 1px solid #444;
+  border-radius: 4px;
+  overflow: hidden;
+  background-color: #222;
+}
+
+.search-input {
+  flex: 1;
+  padding: 8px 15px;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  color: #fff;
+}
+
+.search-input::placeholder {
+  color: #aaa;
+}
+
+.search-btn {
+  padding: 8px 15px;
+  background-color: #333;
+  border: none;
+  border-left: 1px solid #444;
+  cursor: pointer;
+  color: #fff;
+}
+
+/* Right Icons */
+.header-icons {
+  display: flex;
+  align-items: center;
+}
+
+.icon-btn {
+  position: relative;
+  background-color: #046408;
+  border: none;
+  font-size: 16px;
+  color: #fff;
+  margin: 0 10px;
+  cursor: pointer;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.icon-label {
+  font-size: 17px;
+}
+
+.user-profile-container {
+  position: relative;
+  margin-left: 10px;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.user-profile:hover {
+  background-color: #333;
+}
+
+.user-avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  margin-right: 10px;
+  object-fit: cover;
+  border: 2px solid #4CAF50;
+}
+
+.user-name {
+  font-weight: 500;
+  margin-right: 5px;
+}
+
+.fa-angle-down {
+  transition: transform 0.3s;
+}
+
+.fa-angle-down.rotate {
+  transform: rotate(180deg);
+}
+
+/* Profile Dropdown */
+.profile-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: #222;
+  border: 1px solid #444;
+  border-radius: 4px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+  min-width: 200px;
+  z-index: 1001;
+  overflow: hidden;
+}
+
+.profile-dropdown button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px;
+  color: #fff;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.profile-dropdown button:hover {
+  background-color: #333;
+}
+
+.profile-dropdown button i {
+  width: 20px;
+  text-align: center;
+}
+
+/* Password Dialog */
+.password-dialog-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.password-dialog {
+  background-color: #222;
+  padding: 25px;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid #4CAF50;
+  box-shadow: 0 0 15px rgba(76, 175, 80, 0.3);
+}
+
+.password-dialog h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #4CAF50;
+  text-align: center;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #fff;
+  font-size: 14px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #444;
+  background-color: #333;
+  color: #fff;
+}
+
+.dialog-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btn-submit {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+  background-color: #3e8e41;
+}
+
+.btn-cancel {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-cancel:hover {
+  background-color: #d32f2f;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .sidebar-toggle {
+    display: block;
+  }
+  
+  .header-search {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .header-search {
+    display: none;
+  }
+  
+  .logo-text {
+    display: none;
+    padding: 10px;
+  }
+  
+  .icon-label {
+    display: none;
+  }
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.user-role {
+  font-size: 12px;
+  color: #000000;
+  padding: 2px 6px;
+  border-radius: 10px;
+  margin-top: 2px;
+}
+
+
+/* Header Styles */
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  height: 70px;
+  background-color: #000;
+  color: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+/* Sidebar Toggle */
+.sidebar-toggle {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  transition: all 0.3s ease;
+}
+
+.sidebar-toggle:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Logo Section */
+.header-logo {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.logo-img {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+}
+
+.logo-text {
+  font-size: 3rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.logo-text marquee {
+  display: inline-block;
+  width: auto;
+  color: #fff;
+  font-size: 3rem;
+  font-weight: 600;
+  margin: 0 10px;
+  text-shadow: 0 0 5px rgba(0, 255, 100, 0.5);
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+/* Search Bar */
+.header-search {
+  flex: 1;
+  max-width: 500px;
+  margin: 0 20px;
+}
+
+.search-container {
+  display: flex;
+  border: 1px solid #444;
+  border-radius: 4px;
+  overflow: hidden;
+  background-color: #222;
+}
+
+.search-input {
+  flex: 1;
+  padding: 8px 15px;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  color: #fff;
+}
+
+.search-input::placeholder {
+  color: #aaa;
+}
+
+.search-btn {
+  padding: 8px 15px;
+  background-color: #333;
+  border: none;
+  border-left: 1px solid #444;
+  cursor: pointer;
+  color: #fff;
+}
+
+/* Right Icons */
+.header-icons {
+  display: flex;
+  align-items: center;
+}
+
+.icon-btn {
+  position: relative;
+  background-color: #046408;
+  border: none;
+  font-size: 16px;
+  color: #fff;
+  margin: 0 10px;
+  cursor: pointer;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.icon-label {
+  font-size: 17px;
+}
+
+.user-profile-container {
+  position: relative;
+  margin-left: 10px;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.user-profile:hover {
+  background-color: #333;
+}
+
+.user-avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  margin-right: 10px;
+  object-fit: cover;
+  border: 2px solid #4CAF50;
+}
+
+/* FIXED USER INFO SECTION */
+.user-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: transparent !important; /* Remove any background */
+}
+
+.user-name {
+  font-weight: 500;
+  margin-right: 5px;
+  color: #ffffff !important; /* Force white color */
+}
+
+/* FIXED USER ROLE STYLING - No white background */
+.user-role {
+  font-size: 12px;
+  color: #4CAF50 !important; /* Green color to match border */
+  padding: 2px 0; /* Remove horizontal padding */
+  margin-top: 2px;
+  background: transparent !important; /* Remove background completely */
+  border-radius: 0; /* Remove border radius */
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.fa-angle-down {
+  transition: transform 0.3s;
+  color: #fff;
+}
+
+.fa-angle-down.rotate {
+  transform: rotate(180deg);
+}
+
+/* Profile Dropdown */
+.profile-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: #222;
+  border: 1px solid #444;
+  border-radius: 4px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+  min-width: 200px;
+  z-index: 1001;
+  overflow: hidden;
+}
+
+.profile-dropdown button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px;
+  color: #fff;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.profile-dropdown button:hover {
+  background-color: #333;
+}
+
+.profile-dropdown button i {
+  width: 20px;
+  text-align: center;
+}
+
+/* Password Dialog */
+.password-dialog-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.password-dialog {
+  background-color: #222;
+  padding: 25px;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid #4CAF50;
+  box-shadow: 0 0 15px rgba(76, 175, 80, 0.3);
+}
+
+.password-dialog h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #4CAF50;
+  text-align: center;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #fff;
+  font-size: 14px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #444;
+  background-color: #333;
+  color: #fff;
+}
+
+.dialog-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btn-submit {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+  background-color: #3e8e41;
+}
+
+.btn-cancel {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-cancel:hover {
+  background-color: #d32f2f;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .sidebar-toggle {
+    display: block;
+  }
+  
+  .header-search {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .header-search {
+    display: none;
+  }
+  
+  .logo-text {
+    display: none;
+    padding: 10px;
+  }
+  
+  .icon-label {
+    display: none;
+  }
+  
+  /* Show only avatar and dropdown on mobile */
+  .user-info {
+    display: none;
+  }
+  
+  .user-profile {
+    padding: 5px;
+  }
+}

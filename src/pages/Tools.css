@@ -1,0 +1,48 @@
+/* Additional Tools Styles */
+.tools-section {
+    padding: 20px;
+    background-color: #222222d4;
+    border-radius: 10px;
+    
+  }
+
+  .row {
+    display: flex;
+  }
+  .tool-item {
+    background-color: #333333c0;
+    box-shadow: 1px 10px 15px rgba(189, 207, 167, 0.413);
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+  
+  .tool-item:hover {
+    transform: scale(1.05);
+  }
+  
+  .tool-item a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #00acee;
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+  }
+  
+  .tool-item a:hover {
+    background-color: #007bb5;
+  }
+
+  @media (max-width: 768px) {
+    .row {
+      display: flex;
+      flex-direction: column;
+    }
+  }

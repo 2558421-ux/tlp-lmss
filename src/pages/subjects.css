@@ -1,0 +1,129 @@
+.body {          
+  padding-top: 30px;
+}
+
+.back-button {
+  padding: 8px 16px;
+  background: #255e01;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+.school-sections {
+    background-color: rgba(74, 74, 74, 0.6);
+    box-shadow: 1px 10px 15px rgba(141, 255, 2, 0.6);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+  .school-section h2 {
+    color: #2bf408;
+    margin-bottom: 15px;
+  }
+  
+  h3 {
+    color: #8cf88a;
+    margin-bottom: 15px;
+    background-color: rgba(45, 45, 45, 0.6);
+    box-shadow: 1px 10px 15px rgba(141, 255, 2, 0.6);
+  }
+  .teacher {
+    margin-top: 50px;
+    width: 500px;
+  }
+  .teacher:hover {
+    transform: scale(1.15);
+  }
+  .school-sections ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  .school-sections ul li {
+    width: 90%;
+  }
+  .school-logo{
+    width: 300px;
+    border-radius: 20%;
+  }
+
+/* Additional Subjects Styles */
+.subjects-section {
+  padding: 20px;
+  margin: 20px 0;
+  background-color: #222;
+  border-radius: 10px;
+}
+
+.subject-item {
+  background-color: #333;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.subject-item:hover {
+  transform: scale(1.05);
+}
+
+.subject-item a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #00acee;
+  color: #fff;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.subject-item a:hover {
+  background-color: #007bb5;
+}
+
+.subjects-li {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  z-index: 2;
+  position: relative;
+  padding: 30px 20px;
+}
+
+.subjects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); /* Ensures subjects take up full space */
+    gap: 15px;
+}
+
+.subject-card {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+}
+
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.checkbox-container label {
+    font-size: 16px;
+    color: rgb(0, 0, 0); /* Adjust for visibility */
+}
+

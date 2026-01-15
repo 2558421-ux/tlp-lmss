@@ -1,0 +1,64 @@
+/* Search Bar */
+.search-schools {
+    padding: 20px;
+    background-color: #222;
+    text-align: center;
+  }
+  
+  .search-bar input {
+    padding: 10px;
+    width: 300px;
+    border-radius: 5px;
+    border: none;
+    background-color: #333;
+    color: #fff;
+  }
+
+  .search-bar button {
+    padding: 10px 20px;
+    background-color: #00acee;
+    border: none;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .search-bar button:hover {
+    background-color: #007bb5;
+  }
+  
+  /* Map Section */
+  .map-container {
+    margin: 20px 0;
+  }
+  
+  #map {
+    border: 2px solid #00acee;
+    border-radius: 10px;
+  }
+/* School List */
+.school-list {
+    padding: 20px;
+    background-color: #111;
+  }
+  
+  .school-grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+  }
+  
+  .school-item {
+    background-color: #333;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+  
+  .school-item:hover {
+    transform: scale(1.05);
+  }

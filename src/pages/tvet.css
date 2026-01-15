@@ -1,0 +1,121 @@
+h2,h3 {
+    font: 2em sans-serif;
+    color: #efffb0;
+}
+/* List of schools within a province */
+ul {
+    list-style-type: none;
+    padding-left: 0; /* Remove default padding */
+}
+
+ul li {
+    background-color: #000; /* Background for each school */
+    border-radius: 8px; /* Rounded corners */
+    margin-bottom: 15px; /* Space between schools */
+    padding: 15px; /* Padding inside school boxes */
+    font-size: 1.2em; /* Larger font size */
+    transition: background-color 0.3s ease;
+}
+ul li:hover {
+    background-color: #2bff00; /* Change background on hover */
+    color: white; /* Change text color on hover */
+}
+
+a {
+    color: #6aff00;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #fff;
+}
+
+/* Province layout: display provinces in horizontal grid */
+.province-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  /* Styling each province card */
+  .province {
+    flex: 1 1 30%; /* Each province will take about 30% of the container width */
+    background-color: #5d5b5b;
+    padding: 20px;
+    border: 4px double #f0ff50;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+  }
+  
+  /* Hover effect for provinces */
+  .province:hover {
+    transform: scale(1.05);
+  }
+  
+  /* Universities section styling */
+  .university-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  /* Styling each university card */
+.university {
+    flex: 1 1 30%; /* Each university will take about 30% of the container width */
+    background-color: #2b2b2b;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: 4px double #00ff0d; /* Double border effect */
+    transition: transform 0.3s ease;
+    position: relative; /* Allows for pseudo-elements */
+  }
+  
+  /* Hover effect for universities */
+  .university:hover {
+    transform: scale(1.05);
+  }
+  
+  /* List of courses within a university */
+  .university ul {
+    list-style-type: none;
+    padding-left: 0; /* Remove default padding */
+  }
+  
+  .university ul li {
+    background-color: #1a1d06; /* Background for each course */
+    border-radius: 8px; /* Rounded corners */
+    margin-bottom: 15px; /* Space between courses */
+    padding: 15px; /* Padding inside course boxes */
+    font-size: 1.2em; /* Larger font size */
+    transition: background-color 0.3s ease;
+  }
+
+  /* Change background on hover for courses */
+    .university ul li:hover {
+        background-color: #007BFF; /* Change background on hover */
+        color: white; /* Change text color on hover */
+    }
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    header, footer {
+        padding: 15px;
+    }
+
+    h2, h3 {
+        font-size: 1.2em;
+    }
+
+    .province {
+        flex: 1 1 100%; /* On smaller screens, provinces will take full width */
+    }
+}

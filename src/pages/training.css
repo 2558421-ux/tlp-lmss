@@ -1,0 +1,36 @@
+/* training */
+.main {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 1rem;
+    background: #494949;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .training-section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #00ff0d;
+    text-align: center;
+  }
+  
+  .training-list {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .training-list li {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    font-size: 1.1rem;
+  }
+  
+  .training-list li:last-child {
+    border-bottom: none;
+  }
+  
+  .price {
+    color: #28a745;
+    font-weight: bold;
+  }

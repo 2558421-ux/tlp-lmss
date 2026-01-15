@@ -1,0 +1,81 @@
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Container for Books */
+  .container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+  }
+  
+  /* Grid Layout for Books */
+  .books-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+  
+  /* Book Card Styling */
+  .book-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.432);
+    padding: 15px;
+    width: 220px;
+    text-align: center;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  }
+  
+  .book-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 6px 12px rgba(255, 255, 255, 0.594);
+  }
+  
+  /* Book Cover Image */
+  .book-card img {
+    width: 190px;
+    height: 240px;
+    border-radius: 7px;
+    object-fit: cover;
+    margin-bottom: 3px;
+  }
+  
+  /* Book Title */
+  .book-card h3 {
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 10px;
+  }
+  .search-bar{
+    display: flex;
+    max-width: 500px;
+    border: 1px solid #444;
+    border-radius: 4px;
+    overflow: hidden;
+    background-color: #222;
+  }
+  /* View Book Button */
+  .view-button {
+    display: inline-block;
+    background: #005d11;
+    color: white;
+    box-shadow: 0px 6px 12px rgba(0, 255, 4, 0.192);
+    padding: 8px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background 0.3s;
+  }
+  
+  .view-button:hover {
+    background: #338302;
+    color: #ffffff;
+    font: 1.2em sans-serif;
+  }
+  

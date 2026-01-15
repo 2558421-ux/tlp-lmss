@@ -1,0 +1,211 @@
+.container {
+    padding: 20px;
+    background-color: #000;
+    color: white;
+    min-height: 100vh;
+    width: 100%;
+  }
+  
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .header h2 {
+    color: white;
+    font-size: 24px;
+  }
+  
+  .controls {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .search {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+  
+  .search input {
+    background-color: #111;
+    border: 1px solid #333;
+    border-radius: 20px;
+    padding: 8px 15px 8px 35px;
+    color: white;
+    width: 250px;
+  }
+  
+  .search input:focus {
+    outline: none;
+    border-color: #00ff9d;
+  }
+  
+  .searchIcon {
+    position: absolute;
+    left: 12px;
+    color: #777;
+  }
+  
+  .filterBtn, .datePicker {
+    background-color: #111;
+    border: 1px solid #333;
+    border-radius: 20px;
+    padding: 8px 15px;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+  }
+  
+  .filterBtn:hover, .datePicker:hover {
+    border-color: #00ff9d;
+    color: #00ff9d;
+  }
+  
+  .tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .tab {
+    background-color: transparent;
+    border: none;
+    padding: 8px 20px;
+    color: white;
+    cursor: pointer;
+    border-radius: 20px;
+  }
+  
+  .tab:hover {
+    background-color: #111;
+  }
+  
+  .tab.active {
+    background-color: #00ff9d;
+    color: black;
+    font-weight: bold;
+  }
+  
+  .tableContainer {
+    background-color: #393939;
+    border-radius: 10px;
+    overflow-x: auto;
+  }
+  
+  .classTable {
+    width: 100%;
+    border-radius: 10px;
+    border-collapse: collapse;
+    background-color: #3c423b97;
+  }
+  
+  .classTable th, .classTable td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #333;
+  }
+  
+  .classTable th {
+    background-color: #222;
+    color: #00ff9d;
+  }
+  .classTable tr{
+    color: white;
+  }
+  .classTable td{
+    color: white;
+  }
+  .classTable tr:hover {
+    background-color: #54fe6867;
+  }
+  
+  .status {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: capitalize;
+  }
+  
+  .status.upcoming {
+    background-color: rgba(0, 255, 157, 0.2);
+    color: #fff;
+  }
+  
+  .status.completed {
+    background-color: rgba(70, 67, 67, 0.459);
+    color: #f0f0f0;
+  }
+  
+  .actionBtn {
+    border: none;
+    padding: 6px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: bold;
+  }
+  
+  .startBtn {
+    background-color: #00ff9d;
+    color: black;
+  }
+  
+  .startBtn:hover {
+    background-color: #00e68a;
+  }
+  
+  .stopBtn {
+    background-color: #ff3d3d;
+    color: white;
+  }
+  
+  .stopBtn:hover {
+    background-color: #e63333;
+  }
+  
+  .streamingOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  .streamingBox {
+    background-color: #111;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 800px;
+    border: 2px solid #00ff9d;
+  }
+  
+  .streamingBox h3 {
+    color: #00ff9d;
+    margin-bottom: 15px;
+  }
+  
+  .videoPlaceholder {
+    background-color: #000;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #333;
+  }

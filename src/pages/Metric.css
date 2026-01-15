@@ -1,0 +1,87 @@
+/* Metric Certificate Verification */
+/* Header */
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #004080;
+    color: white;
+    display: block;
+    gap: 10px;
+  }
+  
+  header h1 {
+    margin: 0;
+    font-size: 28px;
+  }
+  
+  header p {
+    margin-top: 10px;
+    font-size: 16px;
+  }
+  
+  /* Main Section */
+  main {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background: rgb(41, 41, 41);
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(90, 3, 3, 0.334);
+  }
+
+  /* Form Styles */
+form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form-group {
+    margin-bottom: 20px;
+  }
+  
+  label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+  }
+  
+  input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  button {
+    padding: 12px;
+    font-size: 18px;
+    color: white;
+    background-color: #004080;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  button:hover {
+    background-color: #003060;
+  }
+/* Result Section */
+#result {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    display: none;
+  }
+  
+  #result.success {
+    border-color: #28a745;
+    color: #28a745;
+  }
+  
+  #result.error {
+    border-color: #dc3545;
+    color: #dc3545;
+  }

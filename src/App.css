@@ -1,0 +1,141 @@
+/* Main Content Wrapper */
+.app-content {
+  display: flex;
+  margin-top: 50px;
+  min-height: calc(100vh - 120px);
+}
+
+/* Sidebar Styles */
+.sidebar {
+  position: fixed;
+  top: 60px;
+  left: 0;
+  bottom: 0;
+  width: 300px;
+  background-color: #1b1b1b;
+  color: #fff;
+  overflow-y: auto;
+  transition: transform 0.3s ease, width 0.3s ease;
+  z-index: 100;
+}
+
+.sidebar.collapsed {
+  width: 90px;
+}
+
+/* Main Content Area */
+.vert {
+  flex: 1;
+  margin-left: 300px; /* Match sidebar width */
+  transition: margin-left 0.3s ease;
+}
+
+.sidebar.collapsed + .vert {
+  margin-left: 90px; /* Match collapsed sidebar width */
+}
+
+.main-content {
+  min-height: calc(100vh - 120px);
+  background-color: #00000053;
+}
+
+/* Mobile Styles */
+@media (max-width: 992px) {
+  .sidebar {
+    transform: translateX(-100%);
+  }
+  .main-content {
+    margin: -7px -10px;
+  }
+  .sidebar.mobile-open {
+    transform: translateX(0);
+  }
+  
+  .vert {
+    margin-left: 0 !important;
+  }
+  
+  .sidebar.collapsed {
+    width: 300px; /* Full width when mobile open */
+    transform: translateX(-100%);
+  }
+  
+  .sidebar.collapsed.mobile-open {
+    transform: translateX(0);
+  }
+}
+
+/* Unauthorized Page Styles */
+.unauthorized-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 70vh;
+  padding: 20px;
+}
+
+.unauthorized-content {
+  text-align: center;
+  max-width: 500px;
+  padding: 40px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.unauthorized-content h2 {
+  color: #e74c3c;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.unauthorized-content p {
+  color: #666;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.current-role {
+  background: #3498db;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.unauthorized-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.btn-primary, .btn-secondary {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: #95a5a6;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background: #7f8c8d;
+}
+
